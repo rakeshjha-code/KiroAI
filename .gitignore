@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+chats.json
+*.tmp
+.env
+.streamlit/secrets.toml
